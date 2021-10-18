@@ -1,4 +1,5 @@
-# Aspects of Implementation: (Durlak & DuPre, 2008)
+# Aspects of Implementation: 
+(Durlak & DuPre, 2008)
 
 ## 1. **Fidelity** -> Was the program used as intended?
 * Did students receive the assignment?
