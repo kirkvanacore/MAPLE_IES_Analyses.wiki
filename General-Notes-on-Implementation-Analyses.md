@@ -12,12 +12,12 @@
 * Did students use the assignments? (Assignment Fedility Variables)
 * How much time did the students spend on the assignment?
 
-### 3. **Quality** -> how well program comments were conducted?
+### 3. **Quality** -> how well program components were conducted?
 * Should have been standardized by the digital environment -> may not apply?
 * could be unknown factors like internet quality, technical difficulties that might influence the quality
 * perhaps looking at differences in remote/in-person might get at some aspects of quality, although since the programs were not meant to be blended, perhaps it shouldn't matter
 
-### 4. **Participant responsiveness** -> how engaged engagement?
+### 4. **Participant responsiveness** -> how engage were participants?
 * assignment completion
 * rate/accuracy -> were students gaming the system
 * did the students go back and redo items (FH2T) or take time to review feedback
